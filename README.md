@@ -1,0 +1,2 @@
+# toy-problem-solution
+Solutions for student grade generator, speed detector, and net salary calculator challenges.
